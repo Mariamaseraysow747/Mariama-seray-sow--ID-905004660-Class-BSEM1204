@@ -1,0 +1,134 @@
+/*===========GENERAL RESET========*/
+/*Remove default browser spacings*/
+margin {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Body Styling*/
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+/*===NAVBAR===*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: blue;
+    color: white;
+
+    padding: 15px;
+}
+
+/*=====LOGO====*/
+.logo-section {
+    display: flex;
+    align-items: center;
+
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+/*navigation links*/
+.navlinks {
+    display: flex;
+    list-style: none;
+}
+
+/*space between links*/
+.navlinks li {
+    margin-left: 15px;
+}
+
+/*navlinks styling*/
+
+.navlinks a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+}
+
+.main {
+    text-align: center;
+    padding: 60px;
+    background-color: lightgray;
+
+}
+
+button {
+    padding: 10px;
+    margin-top: 10px;
+    border: none;
+    background-color: blue;
+    color: white;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.card {
+    width: 30%;
+    border: 1px solid gray;
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+}
+
+/* ============Tablet view=========== */
+/*Tablet Screen*/
+@media(max-width: 992px) {
+    .cards {
+        flex-wrap: wrap;
+    }
+
+    .card {
+        width: 45%;
+        margin-bottom: 20px;
+    }
+}
+
+/* ============Mobile View==========*/
+/*Responsive Design For Mobile*/
+@media(max-width: 768px) {
+    .navbar {
+        flex-direction: row;
+    }
+
+    .navlinks {
+        flex-direction: row;
+    }
+
+    .navlinks li {
+        margin-left: 10px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        margin-bottom: 20px;
+    }
+}
